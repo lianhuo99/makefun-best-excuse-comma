@@ -7,7 +7,8 @@ so the judge reads exactly the one-sentence excuse above.
 Why this line: 4:59 and one comma are tiny, specific, and sayable out
 loud, which makes the midnight escalation funny instead of stock.
 'Resurfaced' turns a small edit into a disappearance, and the brand-new
-introduction is the part nobody asked for. One scene, one twist.
+introduction is the part nobody asked for. One scene, one small comma,
+one very large twist.
 """
 
 import os
